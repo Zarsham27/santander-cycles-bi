@@ -1,0 +1,78 @@
+=== Run information ===
+
+Scheme:       weka.clusterers.SimpleKMeans -init 0 -max-candidates 100 -periodic-pruning 10000 -min-density 2.0 -t1 -1.25 -t2 -1.0 -N 2 -A "weka.core.EuclideanDistance -R first-last" -I 500 -num-slots 1 -S 10
+Relation:     Weka_Station_Features_Sample
+Instances:    803
+Attributes:   4
+              Avg_Weekend_Departures
+              Avg_Weekday_Morning_Departures
+              Avg_Weekday_Evening_Departures
+Ignored:
+              Avg_Weekday_Departures
+Test mode:    split 66% train, remainder test
+
+
+=== Clustering model (full training set) ===
+
+
+kMeans
+======
+
+Number of iterations: 10
+Within cluster sum of squared errors: 15.61755101390619
+
+Initial starting points (random):
+
+Cluster 0: 0.1852,0.0154,0.1385
+Cluster 1: 0.1852,0.1538,0.0154
+
+Missing values globally replaced with mean/mode
+
+Final cluster centroids:
+                                              Cluster#
+Attribute                         Full Data          0          1
+                                    (803.0)    (147.0)    (656.0)
+=================================================================
+Avg_Weekend_Departures               0.2852     0.4734     0.2431
+Avg_Weekday_Morning_Departures       0.0859     0.1031     0.0821
+Avg_Weekday_Evening_Departures       0.0973     0.2473     0.0637
+
+
+
+
+Time taken to build model (full training data) : 0 seconds
+
+=== Model and evaluation on test split ===
+
+kMeans
+======
+
+Number of iterations: 9
+Within cluster sum of squared errors: 10.63297173299527
+
+Initial starting points (random):
+
+Cluster 0: 0.1481,0.0308,0.1077
+Cluster 1: 0.3333,0.1231,0.0462
+
+Missing values globally replaced with mean/mode
+
+Final cluster centroids:
+                                              Cluster#
+Attribute                         Full Data          0          1
+                                    (529.0)     (92.0)    (437.0)
+=================================================================
+Avg_Weekend_Departures               0.2881     0.5012     0.2432
+Avg_Weekday_Morning_Departures       0.0873     0.1013     0.0844
+Avg_Weekday_Evening_Departures       0.0956     0.2507      0.063
+
+
+
+
+Time taken to build model (percentage split) : 0 seconds
+
+Clustered Instances
+
+0       52 ( 19%)
+1      222 ( 81%)
+
