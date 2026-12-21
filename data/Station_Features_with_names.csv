@@ -1,0 +1,804 @@
+Start station number,Start station,Avg_Weekday_Departures,Avg_Weekend_Departures,Avg_Weekday_Morning_Departures,Avg_Weekday_Evening_Departures
+000959,"Milroy Walk, South Bank",0.3077,0.2963,0.0769,0.0923
+000960,"Hop Exchange, The Borough",1.1846,1.1852,0.1385,0.4615
+000961,"Union Street, The Borough",0.3692,0.3704,0.0462,0.1538
+000962,"Stamford Street, South Bank",0.3538,0.1481,0.0308,0.1077
+000963,"Bankside Mix, Bankside",0.2769,0.2593,0.0154,0.1231
+000964,"Bath Street, St. Luke's",0.6769,0.3333,0.0769,0.1538
+000965,"Tachbrook Street, Victoria",0.2923,0.3704,0.1846,0.0308
+000966,"New Kent Road, The Borough",0.3692,0.4074,0.1077,0.0615
+000967,"Golden Lane, Barbican",0.3692,0.1481,0.0462,0.1385
+000968,"Warwick Row, Westminster",0.6462,0.3704,0.0462,0.2769
+000969,"Gower Place , Euston",0.4308,0.1481,0.1231,0.1231
+000970,"Scala Street, Fitzrovia",0.3231,0.1481,0.0462,0.1077
+000971,"Godliman Street, St. Paul's",0.3846,0.4815,0.0,0.1538
+000972,"Hampstead Road, Euston",0.5385,0.4074,0.1231,0.1538
+000973,"Bethnal Green Road, Shoreditch",0.5846,0.7407,0.0769,0.1538
+000974,"Guilford Street , Bloomsbury",0.4769,0.2593,0.0769,0.2154
+000975,"Theobald's Road , Holborn",0.4,0.1481,0.0615,0.1385
+000976,"Longford Street, The Regent's Park",0.1846,0.3333,0.0462,0.0462
+000978,"Russell Square Station, Bloomsbury",0.3846,0.2963,0.0,0.2154
+000979,"Wenlock Road , Hoxton",0.4,0.5556,0.1385,0.1231
+000980,"Malet Street, Bloomsbury",0.9231,0.3704,0.0308,0.4154
+000981,"British Museum, Bloomsbury",0.6308,0.2593,0.0308,0.1846
+000982,"Holborn Circus, Holborn",0.6462,0.2593,0.0462,0.3385
+000983,"Euston Road, Euston",0.3231,0.1852,0.0615,0.0462
+000984,"Finsbury Circus, Liverpool Street",0.9077,0.1481,0.2154,0.4
+000985,"Hatton Garden, Holborn",0.6769,0.3333,0.0615,0.2154
+000986,"Finsbury Library , Finsbury",0.3385,0.2222,0.1077,0.0769
+000988,"Great Russell Street, Bloomsbury",0.2308,0.1481,0.0,0.0769
+000989,"Murray Grove , Hoxton",0.3692,0.2963,0.1385,0.0308
+000990,"Cotton Garden Estate, Kennington",0.2769,0.1111,0.1231,0.0615
+000991,"Crosswall, Tower",0.9538,0.1111,0.2615,0.2154
+000992,"St. John Street, Finsbury",0.2,0.2593,0.0769,0.0154
+000993,"Drummond Street , Euston",0.2154,0.1111,0.1077,0.0
+000994,"Tanner Street, Bermondsey",0.3846,0.6296,0.2,0.0923
+000995,"Little Argyll Street, West End",0.6308,0.8889,0.0769,0.2154
+000996,"Borough High Street, The Borough",0.3692,0.2593,0.0462,0.0769
+000997,"Worship Street, Shoreditch",0.4923,0.1481,0.0308,0.3231
+000998,"Lollard Street, Vauxhall",0.2769,0.1852,0.0923,0.0462
+000999,"Queen Street 1, Bank",1.0,0.3333,0.1077,0.5846
+001000,"Vauxhall Cross, Vauxhall",0.6154,0.5185,0.0769,0.2154
+001001,"West Cromwell Road, Earl's Court",0.2615,0.4074,0.1231,0.0154
+001002,"Holy Trinity Brompton, Knightsbridge",0.3385,0.2593,0.0462,0.0462
+001003,"Chapel Place, Marylebone",0.5538,0.2593,0.0615,0.2615
+001004,"Doric Way , Somers Town",0.6769,0.2963,0.2308,0.1077
+001005,"Eversholt Street , Camden Town",0.3077,0.1852,0.1846,0.0154
+001006,"Percy Street, Bloomsbury",0.4154,0.4074,0.0154,0.1538
+001007,"Drury Lane, Covent Garden",0.6,0.3704,0.0308,0.2308
+001008,"Hatton Wall, Holborn",0.5692,0.4815,0.1077,0.1846
+001009,"Taviton Street, Bloomsbury",0.5077,0.4444,0.0308,0.1385
+001010,"Cartwright Gardens , Bloomsbury",0.3692,0.0741,0.0923,0.0923
+001011,"Argyle Street, Kings Cross",1.2769,1.0741,0.5846,0.1846
+001012,"Christopher Street, Liverpool Street",0.3077,0.1111,0.0462,0.1538
+001013,"St. Chad's Street, King's Cross",0.2154,0.2593,0.0769,0.0308
+001015,"New Globe Walk, Bankside",0.3077,0.1852,0.0462,0.1385
+001016,"Hereford Road, Bayswater",0.4,0.3333,0.1692,0.0923
+001017,"Great Dover Street, The Borough",0.4,0.4444,0.1385,0.0462
+001018,"Phillimore Gardens, Kensington",0.4,0.4074,0.0615,0.0769
+001019,"Ampton Street , Clerkenwell",0.1692,0.3704,0.0462,0.0
+001020,"Leonard Circus , Shoreditch",0.4923,0.2593,0.0462,0.1538
+001022,"Brunswick Square, Bloomsbury",0.5692,0.5185,0.0462,0.2769
+001023,"River Street , Clerkenwell",0.2615,0.2222,0.0615,0.0769
+001024,"Park Street, Bankside",0.2462,0.2963,0.0,0.0923
+001025,"Bolsover Street, Fitzrovia",0.3692,0.2593,0.0615,0.0769
+001026,"Roscoe Street, St. Luke's",0.1538,0.1481,0.0308,0.0154
+001027,"Warwick Avenue Station, Maida Vale",0.3692,0.3704,0.1692,0.0615
+001028,"William IV Street, Strand",0.6,0.5185,0.0615,0.1538
+001029,"Windsor Terrace, Hoxton",0.3538,0.4444,0.1385,0.0615
+001030,"Lisson Grove, St. John's Wood",0.2,0.1481,0.1077,0.0462
+001031,"Nesham Street, Wapping",0.6,0.5185,0.1846,0.1231
+001032,"New Inn Yard, Shoreditch",0.4308,0.3704,0.0923,0.1692
+001033,"Paddington Street, Marylebone",0.2923,0.2963,0.0462,0.0923
+001034,"Bruton Street, Mayfair",0.2769,0.0741,0.0,0.1692
+001035,"Boston Place, Marylebone",0.9846,0.1481,0.4,0.1846
+001036,"Crawford Street, Marylebone",0.3385,0.2963,0.0923,0.0308
+001037,"Park Lane , Hyde Park",0.4923,0.5926,0.0,0.1077
+001038,"Harrington Square 1, Camden Town",0.2308,0.1852,0.0462,0.0154
+001039,"Wapping High Street, Wapping",0.2769,0.1852,0.1385,0.0462
+001040,"West Smithfield Rotunda, Farringdon",0.7077,0.2963,0.1538,0.2
+001041,"Westbourne Grove, Bayswater",0.5231,0.1111,0.1846,0.0462
+001042,"Woodstock Street, Mayfair",0.2308,0.1481,0.0154,0.1077
+001043,"Museum of London, Barbican",0.5692,0.1481,0.0308,0.3385
+001044,"The Guildhall, Guildhall",0.3077,0.037,0.0,0.1385
+001045,"Jewry Street, Aldgate",0.4154,0.2593,0.0769,0.1077
+001046,"Vauxhall Bridge , Pimlico",0.2,0.1852,0.0308,0.0154
+001047,"Falkirk Street, Hoxton",0.3077,0.1852,0.1077,0.0
+001048,"Queen Victoria Street, St. Paul's",0.5231,0.1852,0.0154,0.2769
+001049,"Finsbury Leisure Centre, St. Luke's",0.5538,0.4074,0.1231,0.1538
+001050,"Park Road (Baker Street), The Regent's Park",0.7538,0.4815,0.1077,0.1846
+001051,"Shoreditch Park, Hoxton",0.3846,0.4444,0.1846,0.0462
+001052,"Soho Square , Soho",1.3231,1.037,0.0308,0.5385
+001053,"Clerkenwell Green, Clerkenwell",0.5538,0.2593,0.0154,0.2462
+001054,"East Road, Hoxton",0.3077,0.2222,0.1846,0.0308
+001055,"Wellington Road, St. John's Wood",0.2462,0.1481,0.1077,0.0769
+001056,"Finsbury Square , Moorgate",0.3538,0.037,0.0308,0.1538
+001057,"Hardwick Street, Clerkenwell",0.2154,0.1111,0.1231,0.0154
+001058,"Orchard Place, Blackwall Tunnel",0.0615,0.0741,0.0308,0.0
+001059,"Albert Embankment, Vauxhall",0.2615,0.1111,0.0923,0.0769
+001060,"Torrens Street, Angel",0.2923,0.4815,0.0769,0.0462
+001061,"Stonecutter Street, Holborn",0.2308,0.0,0.0,0.1231
+001062,"Braham Street, Aldgate",0.8154,0.1852,0.1231,0.3538
+001063,"Wood Street, Guildhall",0.2462,0.037,0.0308,0.1385
+001064,"Old Street Station, St. Luke's",0.9692,0.6667,0.1231,0.3846
+001065,"Aldersgate Street, Barbican",0.5692,0.5556,0.1385,0.1692
+001066,"Calshot Street , King's Cross",0.1846,0.037,0.0615,0.0
+001067,"St. James's Square, St. James's",0.9692,0.7037,0.0615,0.5538
+001068,"Norton Folgate, Liverpool Street",0.3231,0.3333,0.0308,0.2
+001069,"Eaton Square, Belgravia",0.1846,0.0741,0.0308,0.0308
+001070,"Bricklayers Arms, Borough",0.4462,0.7037,0.1692,0.0462
+001071,"Tower Gardens , Tower",0.6308,0.963,0.0615,0.1231
+001072,"Waterloo Station 3, Waterloo",2.0308,0.3704,1.4615,0.0923
+001073,"Kennington Road Post Office, Oval",0.4154,0.2593,0.1538,0.0615
+001074,"Newgate Street , St. Paul's",0.8923,0.037,0.0462,0.5846
+001075,"Hyde Park Corner, Hyde Park",1.4769,2.3333,0.1231,0.4
+001076,"Walnut Tree Walk, Vauxhall",0.2462,0.2222,0.1077,0.0462
+001077,"Royal London Hospital, Whitechapel",0.6,0.7037,0.0154,0.2923
+001078,"Lambeth Road, Vauxhall",0.2462,0.2963,0.0462,0.1231
+001079,"Endsleigh Gardens, Euston",0.6615,0.1852,0.1846,0.1077
+001080,"Great Tower Street, Monument",0.7077,0.7778,0.0462,0.3231
+001081,"Liverpool Road (N1 Centre), Angel",0.4154,0.6296,0.1385,0.0923
+001082,"Borough Road, Elephant & Castle",0.3077,0.1852,0.0769,0.0923
+001083,"Commercial Street, Shoreditch",0.4154,0.2963,0.0462,0.1538
+001084,"Pindar Street, Liverpool Street",0.1385,0.0741,0.0,0.0615
+001085,"Old Quebec Street, Marylebone",0.5385,0.5556,0.0615,0.1385
+001086,"Baker Street, Marylebone",0.4,0.1481,0.1538,0.1077
+001087,"Belgrave Road, Victoria",0.3385,0.1481,0.0615,0.1077
+001088,"Triangle Car Park, Hyde Park",0.4615,0.9259,0.0,0.2
+001089,"Queen's Gate (Central), South Kensington",0.2462,0.2593,0.0,0.1231
+001090,"Warren Street Station, Euston",0.8,0.8148,0.0308,0.2769
+001091,"St. John's Wood Church, The Regent's Park",0.1846,0.2222,0.0769,0.0
+001092,"Moorfields, Moorgate",0.6462,0.1481,0.0923,0.3692
+001093,"Kennington Cross, Kennington",0.6154,0.4074,0.2769,0.0462
+001094,"Wright's Lane, Kensington",0.5538,0.5185,0.0462,0.1846
+001095,"LSBU (Borough Road), Elephant & Castle",0.1846,0.1852,0.0615,0.0308
+001096,"Bayswater Road, Hyde Park",0.6615,0.8889,0.2154,0.1846
+001097,"Northumberland Avenue, Strand",0.3385,0.1852,0.0769,0.0923
+001098,"Lower Thames Street, Monument",0.2462,0.1111,0.0308,0.0923
+001099,"Frampton Street, Paddington",0.2154,0.2963,0.0462,0.0462
+001100,"Strand, Strand",0.8615,0.3333,0.0,0.4
+001101,"Knightsbridge, Hyde Park",0.1846,0.4074,0.0308,0.0
+001102,"Leman Street, Aldgate",0.3538,0.4074,0.0615,0.0769
+001103,"Gloucester Street, Pimlico",0.4308,0.2963,0.1385,0.1077
+001104,"Claremont Square, Angel",0.2462,0.1481,0.0462,0.0462
+001105,"LMU Commercial Road, Whitechapel",0.4,0.2593,0.0923,0.1231
+001106,"Rampayne Street, Pimlico",0.4,0.4444,0.1385,0.0615
+001107,"Gloucester Road Station, South Kensington",0.4154,0.6296,0.0615,0.1077
+001108,"North Wharf Road, Paddington",0.3077,0.1111,0.0615,0.0462
+001109,"Wellington Arch, Hyde Park",0.6769,0.4444,0.0615,0.2308
+001110,"Palace Gate, Kensington Gardens",0.4154,0.6667,0.0769,0.1231
+001111,"St. Pancras Way, Camden Town",0.0923,0.1111,0.0,0.0154
+001112,"Nutford Place, Marylebone",0.2154,0.2963,0.0615,0.0
+001113,"Trebovir Road, Earl's Court",0.3385,0.2963,0.1231,0.0308
+001114,"Pont Street, Knightsbridge",0.3846,0.2593,0.0,0.1077
+001115,"Ilchester Place, Kensington",0.1077,0.2593,0.0154,0.0154
+001116,"Emperor's Gate, South Kensington",0.4308,0.2963,0.0923,0.0769
+001117,"Lambeth North Station, Waterloo",0.2615,0.3333,0.0462,0.0769
+001118,"Hampton Street, Walworth",0.3538,0.1852,0.1385,0.0615
+001120,"Chepstow Villas, Notting Hill",0.2462,0.3704,0.0615,0.0462
+001121,"Lexham Gardens, Kensington",0.2615,0.2963,0.0923,0.1077
+001122,"Ashley Place, Victoria",0.3846,0.1852,0.0923,0.0769
+001123,"Southampton Place, Holborn",0.2769,0.0741,0.0154,0.0923
+001124,"Sumner Place, South Kensington",0.3077,0.1481,0.0154,0.1538
+001126,"North Audley Street, Mayfair",0.4923,0.3333,0.0308,0.2308
+001127,"Risinghill Street, Angel",0.2769,0.0741,0.0923,0.0462
+001128,"Westbourne Green, Westbourne",0.2308,0.3704,0.0615,0.0462
+001129,"Sun Street, Liverpool Street",0.4923,0.1111,0.0923,0.2769
+001130,"Grove End Road, St. John's Wood",0.2615,0.2593,0.0923,0.0154
+001131,"Graham Street, Angel",0.5077,0.2593,0.1846,0.0615
+001132,"Albert Gate, Hyde Park",1.0769,1.0741,0.1231,0.4462
+001133,"Baylis Road, Waterloo",0.9231,0.8889,0.3231,0.2462
+001134,"Warwick Road, Olympia",0.3692,0.4074,0.1538,0.0615
+001135,"Claverton Street, Pimlico",0.3231,0.2963,0.0923,0.0462
+001136,"London Zoo,  The Regent's Park",0.2462,0.1852,0.0462,0.0462
+001137,"Harper Road, The Borough",0.2462,0.1852,0.0615,0.0769
+001138,"Elizabeth Bridge, Victoria",0.5231,0.5185,0.0923,0.1846
+001139,"Carey Street, Holborn",0.2308,0.2222,0.0,0.1077
+001140,"Grosvenor Road, Pimlico",0.2769,0.2222,0.1077,0.0308
+001141,"Kingsway, Covent Garden",0.2308,0.0741,0.0,0.0308
+001142,"Tooley Street, Bermondsey",1.0923,0.7407,0.2769,0.3231
+001143,"Kensington Church Street, Kensington",0.4462,0.3333,0.1385,0.0462
+001144,"Poured Lines, Bankside",0.2462,0.1481,0.0,0.0923
+001145,"Bucknall Street, Covent Garden",0.4308,0.4815,0.0154,0.2154
+001146,"Tysoe Street, Clerkenwell",0.3231,0.1852,0.0615,0.0923
+001147,"Clifton Road, Maida Vale",0.3385,0.2593,0.0923,0.0462
+001148,"Queen Mother Sports Centre, Victoria",0.4154,0.5185,0.0769,0.0615
+001150,"Queensway, Kensington Gardens",0.6,0.6667,0.2154,0.0923
+001151,"Whitehall Place, Strand",0.6308,0.3333,0.0615,0.2462
+001152,"Marylebone Lane, Marylebone",0.4615,0.1852,0.0308,0.1692
+001153,"Pall Mall East, West End",0.2154,0.5556,0.0,0.0923
+001154,"Kennington Road, Vauxhall",0.3231,0.2963,0.0923,0.0615
+001155,"Regency Street, Westminster",0.3385,0.2593,0.0923,0.1077
+001156,"Bedford Way, Bloomsbury",0.4,0.1111,0.0462,0.1692
+001157,"Black Lion Gate, Kensington Gardens",0.8154,1.5556,0.1692,0.2923
+001158,"St. Martin's Street, West End",0.2,0.1852,0.0,0.0615
+001159,"Berry Street, Clerkenwell",0.4615,0.2593,0.1077,0.1231
+001160,"Craven Street, Strand",0.7231,0.4444,0.1231,0.2154
+001161,"Brushfield Street, Liverpool Street",0.9538,0.5185,0.0308,0.4462
+001162,"Dorset Square, Marylebone",0.4154,0.4444,0.1538,0.0615
+001163,"Wardour Street, Soho",0.3846,0.4815,0.0615,0.0615
+001164,"Portland Place, Marylebone",0.3077,0.2222,0.0308,0.1077
+001165,"Riverlight North, Nine Elms",0.4769,0.4815,0.1077,0.1231
+001166,"Bell Street , Marylebone",0.5385,0.4074,0.1846,0.0769
+001167,"South Wharf Road, Paddington",0.3846,0.2222,0.1538,0.0923
+001169,"Grosvenor Crescent, Belgravia",0.1538,0.1852,0.0,0.0308
+001170,"Horseferry Road, Westminster",0.3231,0.2222,0.0308,0.0769
+001171,"New Road 1 , Whitechapel",0.3692,0.3333,0.0769,0.0769
+001172,"Queen's Gate (South), South Kensington",0.2154,0.2222,0.0154,0.0462
+001173,"Gloucester Terrace, Bayswater",0.2923,0.2593,0.0769,0.0308
+001174,"Alderney Street, Pimlico",0.3231,0.4815,0.1077,0.0462
+001175,"Mallory Street, Marylebone",0.1692,0.1852,0.0769,0.0308
+001176,"Waterloo Road, South Bank",0.2923,0.0741,0.0923,0.0462
+001177,"Seville Street, Knightsbridge",0.4462,0.2593,0.0308,0.2
+001178,"Cleveland Gardens, Bayswater",0.2923,0.1111,0.0923,0.0462
+001179,"Chelsea Green, Chelsea",0.1846,0.3704,0.0615,0.0154
+001180,"Bourne Street, Belgravia",0.3077,0.3333,0.0769,0.0615
+001182,"Notting Hill Gate Station, Notting Hill",0.4308,0.5926,0.0923,0.0769
+001183,"Bramham Gardens, Earl's Court",0.4769,0.2963,0.1231,0.0923
+001184,"St. Mary Axe, Aldgate",0.4308,0.2593,0.0462,0.2462
+001186,"Belvedere Road 1, South Bank",0.3077,0.2963,0.0923,0.0462
+001187,"St. John's Wood Road, St. John's Wood",0.2615,0.1852,0.1077,0.0
+001188,"London Zoo Car Park, The Regent's Park",0.0923,0.1481,0.0154,0.0462
+001189,"Long Lane , Bermondsey",0.5077,0.3333,0.1692,0.1692
+001190,"Kennington Lane Rail Bridge, Vauxhall",0.9231,0.3704,0.3692,0.1231
+001191,"Barbican Centre, Barbican",0.3231,0.3333,0.0462,0.1385
+001192,"Embankment (Savoy), Strand",0.2462,0.1481,0.0154,0.0615
+001193,"Kensington Gore, Knightsbridge",0.2462,0.0741,0.0,0.0769
+001194,"Westminster University, Marylebone",0.1846,0.0741,0.0308,0.0154
+001195,"St. George's Square, Pimlico",0.4308,0.5185,0.1538,0.0923
+001196,"Vincent Square, Westminster",0.1846,0.0741,0.0154,0.0462
+001197,"Sackville Street, Mayfair",0.4308,0.2222,0.0,0.2308
+001199,"The Tennis Courts, The Regent's Park",0.2308,0.2222,0.0154,0.0769
+001200,"Ontario Street, Elephant & Castle",0.3385,0.2593,0.1538,0.0462
+001201,"Bank of England Museum, Bank",0.4462,0.1852,0.0615,0.1077
+001202,"Wellington Street , Strand",0.6154,0.4444,0.0308,0.1846
+001203,"Eastbourne Mews, Paddington",0.9692,0.4074,0.3385,0.2462
+001204,"Queen's Gate (North), Kensington",0.3692,0.4815,0.0,0.1385
+001205,"Black Prince Road, Vauxhall",0.1846,0.2593,0.0923,0.0154
+001206,"Montpelier Street, Knightsbridge",0.3846,0.4074,0.0615,0.1385
+001207,"Tavistock Street, Covent Garden",0.2615,0.3333,0.0,0.0615
+001208,"Dickens Square, Borough",0.1846,0.1111,0.0462,0.0308
+001209,"Empire Square, The Borough",0.5385,0.5556,0.1538,0.1846
+001210,"Nevern Place, Earl's Court",0.1692,0.0741,0.0615,0.0462
+001211,"Bunhill Row, Moorgate",0.6,0.3333,0.0923,0.3538
+001212,"Concert Hall Approach, South Bank",0.3846,0.2222,0.1538,0.0462
+001213,"Curlew Street, Shad Thames",0.6,0.4815,0.1538,0.0769
+001214,"Kensington Olympia Station, Olympia",0.2462,0.2222,0.0615,0.0462
+001216,"Swan Street, The Borough",0.3385,0.3704,0.1538,0.0308
+001217,"Serpentine Car Park, Hyde Park",0.8,0.6667,0.0923,0.2308
+001218,"Flood Street, Chelsea",0.8,0.1111,0.1846,0.2769
+001219,"Lower Marsh, Waterloo",0.3692,0.0741,0.1077,0.0923
+001220,"Imperial College, Knightsbridge",1.0,0.7037,0.1077,0.5692
+001221,"St. George Street, Mayfair",0.2923,0.2593,0.0154,0.1077
+001222,"Goswell Road (City Uni), Finsbury",0.3385,0.2963,0.0769,0.0769
+001223,"Buxton Street 1, Shoreditch",0.0769,0.037,0.0,0.0154
+001224,"Vauxhall Street, Vauxhall",0.4462,0.1852,0.1846,0.0923
+001225,"George Street, Marylebone",0.3077,0.1481,0.0615,0.0769
+001226,"Macclesfield Rd, St Lukes",0.6308,0.3333,0.2923,0.1231
+001227,"Devonshire Terrace, Bayswater",0.5692,0.4074,0.1385,0.1538
+001228,"Southampton Street, Strand",0.4615,0.5926,0.0923,0.1077
+001229,"High Holborn , Covent Garden",0.4615,0.4444,0.0769,0.0923
+001230,"Millennium Hotel, Mayfair",0.2308,0.0,0.0,0.0462
+001231,"Queen's Gate, Kensington Gardens",0.2923,0.5556,0.0308,0.0769
+002585,"Orsett Terrace, Bayswater",0.1077,0.1111,0.0769,0.0154
+002586,"Cloudesley Road, Angel",0.3385,0.1852,0.1538,0.0154
+002587,"Wormwood Street, Liverpool Street",1.3846,0.4074,0.4308,0.4308
+002589,"Pembridge Villas, Notting Hill",0.1692,0.4074,0.0769,0.0308
+002633,"Palace Gardens Terrace, Notting Hill",0.3692,0.5926,0.1385,0.0769
+002635,"Agar Grove, Camden Town",0.2462,0.1852,0.1538,0.0154
+002636,"Prince Albert Road, The Regent's Park",0.2615,0.3333,0.0308,0.0462
+002637,"Bermondsey Street, Bermondsey",0.4308,0.3704,0.1538,0.0923
+002639,"King Edward Walk, Waterloo",0.0923,0.037,0.0308,0.0308
+002641,"New North Road 2, Hoxton",0.1231,0.1111,0.0462,0.0462
+002648,"Waterloo Bridge, South Bank",0.2462,0.0,0.0769,0.0615
+002649,"Sardinia Street, Holborn",0.4154,0.1852,0.0308,0.2154
+002660,"Frith Street, Soho",0.2769,0.0741,0.0154,0.0308
+002662,"Butler Place, Westminster",0.2462,0.1111,0.0462,0.0923
+002665,"Lord's, St. John's Wood",0.0923,0.0,0.0154,0.0308
+002666,"Howick Place, Westminster",0.6,0.4074,0.1846,0.2154
+002667,"Tower Wharf, Bermondsey",0.3846,0.3704,0.1385,0.0923
+002669,"Charlotte Street, Fitzrovia",0.2308,0.1852,0.0,0.0769
+002670,"Paddington Green, Paddington",0.2154,0.1481,0.0462,0.0769
+002677,"Natural History Museum, South Kensington",0.4462,0.0741,0.0,0.2923
+002678,"Farm Street, Mayfair",0.2308,0.0741,0.0154,0.1538
+002679,"George Row, Bermondsey",0.3692,0.4815,0.1538,0.0615
+002680,"Harrowby Street, Marylebone",0.2615,0.2593,0.0923,0.0769
+002681,"Harriet Street, Knightsbridge",0.2154,0.1111,0.0308,0.0923
+002682,"Turquoise Island, Notting Hill",0.3538,0.3704,0.0615,0.1077
+002683,"Millbank Tower, Pimlico",0.2923,0.2593,0.0,0.1692
+002685,"South Kensington Station, South Kensington",0.5077,0.3704,0.0923,0.2
+002686,"Royal College Street, Camden Town",0.3692,0.1111,0.1077,0.0769
+002687,"Brick Lane Market, Shoreditch",0.2,0.4074,0.0462,0.0615
+002688,"Clifford Street, Mayfair",0.3077,0.0741,0.0154,0.1538
+002690,"City Road, Angel",0.3385,0.1111,0.1846,0.0154
+002691,"Howland Street, Fitzrovia",0.4462,0.2593,0.0769,0.1692
+002692,"Waterloo Station 2, Waterloo",0.8,0.1481,0.3077,0.0769
+002693,"Shouldham Street, Marylebone",0.3077,0.1481,0.1385,0.0615
+002694,"Clapham Common Station, Clapham Common",0.5385,0.6296,0.1385,0.1385
+002695,"Cadogan Gardens, Chelsea",0.2769,0.3333,0.0615,0.0462
+002696,"Waterloo Station 1, Waterloo",1.4769,0.5556,0.8308,0.2462
+002698,"Aberdeen Place, St. John's Wood",0.1846,0.1852,0.0769,0.0
+002699,"Snow Hill, Farringdon",0.2923,0.0,0.0462,0.1385
+002701,"Columbia Road, Shoreditch",0.3538,0.2963,0.0769,0.1077
+002703,"Fire Brigade Pier, Vauxhall",0.2923,0.2222,0.0462,0.0923
+003420,"Sedding Street, Sloane Square",0.5385,0.2963,0.1077,0.2
+003421,"Red Lion Square, Holborn",0.2923,0.0741,0.0462,0.1231
+003422,"Charlbert Street, St. John's Wood",0.1231,0.2593,0.0769,0.0
+003423,"Maida Vale, Maida Vale",0.4154,0.4074,0.0769,0.1077
+003424,"Broadcasting House, Marylebone",0.4308,0.2593,0.0154,0.2
+003425,"Northington Street , Holborn",0.6,0.4074,0.2,0.2
+003426,"Lansdowne Drive, Hackney Central",0.1692,0.2963,0.1231,0.0154
+003427,"Fanshaw Street, Hoxton",0.6154,0.3333,0.1846,0.1385
+003428,"Pancras Road, King's Cross",0.2308,0.2222,0.0615,0.0308
+003429,"Abbey Orchard Street, Westminster",0.5385,0.1111,0.0308,0.2769
+003430,"Central House, Aldgate",0.5846,0.3704,0.2462,0.0923
+003431,"Grafton Street, Mayfair",0.2154,0.0,0.0,0.1077
+003432,"Farringdon Lane, Clerkenwell",0.3385,0.2963,0.0154,0.1385
+003433,"Sadlers Sports Centre, Finsbury",0.4154,0.1481,0.1385,0.0923
+003434,"Sancroft Street, Vauxhall",0.1077,0.0741,0.0308,0.0154
+003435,"Gloucester Road (Central), South Kensington",0.2462,0.1481,0.0308,0.0923
+003436,"Derry Street, Kensington",0.8,0.6667,0.1538,0.3077
+003437,"Curzon Street, Mayfair",0.1385,0.037,0.0,0.0462
+003439,"Tavistock Place, Bloomsbury",0.2769,0.2963,0.0154,0.0923
+003440,"Royal Avenue 1, Chelsea",0.1692,0.2222,0.0462,0.0154
+003441,"Vicarage Gate, Kensington",0.1692,0.1852,0.0308,0.0462
+003442,"Abingdon Villas, Kensington",0.1692,0.1852,0.0462,0.0154
+003444,"Penywern Road, Earl's Court",0.5385,0.4074,0.1077,0.1538
+003445,"Shoreditch High Street, Shoreditch",0.6769,0.4444,0.1385,0.2462
+003446,"De Vere Gardens, Kensington",0.2769,0.1481,0.0308,0.0769
+003447,"Gloucester Road (North), Kensington",0.4154,0.2593,0.0462,0.1538
+003448,"Webber Street , Southwark",0.3231,0.1481,0.0769,0.1077
+003449,"Breams Buildings, Holborn",0.4,0.1111,0.0154,0.2
+003450,"Great Titchfield Street, Fitzrovia",0.2923,0.2593,0.0615,0.0923
+003451,"Golden Square, Soho",0.4769,0.2963,0.0923,0.1538
+003452,"Panton Street, West End",0.6462,0.6296,0.0615,0.2
+003454,"Denyer Street, Knightsbridge",0.1846,0.1111,0.0769,0.0462
+003455,"Arundel Street, Temple",0.3231,0.1852,0.0,0.1077
+003456,"Portugal Street, Holborn",0.2308,0.4074,0.0,0.1077
+003457,"Rochester Row, Westminster",0.4154,0.2222,0.1538,0.1077
+003458,"Waterloo Place, St. James's",0.3538,0.5185,0.0,0.1538
+003459,"Collingham Gardens, Earl's Court",0.1385,0.2963,0.0308,0.0154
+003460,"Warwick Square, Pimlico",0.4769,0.3333,0.2615,0.0462
+003461,"Sloane Avenue, Knightsbridge",0.2923,0.4444,0.0615,0.1231
+003462,"Royal Avenue 2, Chelsea",0.2923,0.2963,0.0615,0.1077
+003463,"Argyll Road, Kensington",0.1846,0.2222,0.0615,0.0615
+003464,"Green Street, Mayfair",0.3846,0.1852,0.0,0.1385
+003465,"Eccleston Place, Victoria",0.8615,0.3333,0.2154,0.2923
+003467,"Dock Street, Wapping",0.4308,0.5926,0.0769,0.0923
+003468,"Margery Street, Clerkenwell",0.2154,0.2222,0.0923,0.0615
+003469,"Cadogan Place, Knightsbridge",0.1538,0.1852,0.0,0.0308
+003470,"Great Percy Street, Clerkenwell",0.1692,0.3704,0.0462,0.0462
+003471,"Chadwell Street, Angel",0.2769,0.2593,0.0615,0.0615
+003472,"Colombo Street, Southwark",0.1385,0.037,0.0462,0.0462
+003473,"Belgrave Square, Belgravia",0.2923,0.0,0.0308,0.1077
+003476,"Hinde Street, Marylebone",0.3846,0.2222,0.0308,0.1077
+003477,"Porchester Place, Paddington",0.4462,0.6296,0.0923,0.1077
+003478,"Guildhouse Street, Victoria",0.2923,0.1481,0.0923,0.0769
+003479,"Old Brompton Road, South Kensington",0.2923,0.2963,0.0462,0.0615
+003480,"Smith Square, Westminster",0.4769,0.0741,0.0923,0.1846
+003481,"Rodney Road , Walworth",0.2,0.1852,0.0769,0.0154
+003482,"Beaumont Street, Marylebone",0.3538,0.1852,0.0769,0.0615
+003483,"Fashion Street, Whitechapel",0.3692,0.3333,0.0308,0.1077
+003484,"Houghton Street, Strand",0.2769,0.1111,0.0,0.1231
+003485,"Tyers Gate, Bermondsey",0.2,0.3333,0.0462,0.0615
+003486,"St. Luke's Church, Chelsea",0.3077,0.2222,0.0308,0.0923
+003487,"Campden Hill Road, Notting Hill",0.0769,0.1111,0.0154,0.0154
+003488,"Charles II Street, West End",0.4308,0.1481,0.0,0.1846
+003489,"Broadwick Street, Soho",0.5077,0.5556,0.0615,0.2308
+003490,"Southwick Street, Paddington",0.5385,0.4815,0.1385,0.1231
+003491,"Princes Square, Bayswater",0.1692,0.0741,0.0615,0.0462
+003492,"Putney Pier, Wandsworth",0.3077,0.3333,0.1231,0.1231
+003493,"South Audley Street, Mayfair",0.1846,0.1111,0.0,0.0769
+003494,"Foley Street, Fitzrovia",0.5846,0.2963,0.0769,0.2462
+003495,"Wells Street, Fitzrovia",0.6462,0.0741,0.0769,0.3692
+003496,"St Mary's Hospital, Paddington",0.6,0.3704,0.1231,0.1231
+003497,"Rathbone Street, Fitzrovia",0.3231,0.037,0.0769,0.0769
+003498,"Geraldine Street, Elephant & Castle",0.1538,0.0741,0.0462,0.0615
+003499,"Prince Consort Road, Knightsbridge",0.3231,0.1111,0.0,0.1538
+003500,"Baldwin Street, St. Luke's",0.3538,0.2593,0.0769,0.1538
+003501,"Clifton Street, Shoreditch",0.2154,0.037,0.0154,0.1231
+003502,"Palissy Street, Shoreditch",0.3077,0.2593,0.1846,0.0
+003504,"Moor Street, Soho",0.6923,0.9259,0.0154,0.1385
+003505,"Marloes Road, Kensington",0.0615,0.1852,0.0,0.0154
+003506,"Stanhope Gate, Mayfair",0.1538,0.1111,0.0,0.0923
+003507,"Store Street, Bloomsbury",0.4154,0.1111,0.0462,0.1538
+010621,"Upper Grosvenor Street, Mayfair",0.0615,0.1111,0.0,0.0308
+010623,"Greycoat Street , Westminster",0.1077,0.037,0.0,0.0615
+010624,"Strata, Elephant & Castle",0.7846,0.4815,0.2462,0.1692
+010625,"Penfold Street, Marylebone",0.1231,0.3333,0.0308,0.0308
+010627,"Grosvenor Square, Mayfair",0.4923,0.2593,0.1538,0.1692
+010628,"Cleaver Street, Kennington",0.1846,0.1852,0.0923,0.0308
+010629,"Rotherhithe Roundabout, Rotherhithe",0.2154,0.2222,0.0462,0.0615
+010630,"George Place Mews, Marylebone",0.0769,0.1481,0.0308,0.0154
+010631,"Holland Park, Kensington",0.2,0.1111,0.0462,0.0923
+010632,"Kensington Town Hall, Kensington",0.1692,0.0,0.0462,0.0769
+022158,"Exhibition Road Museums 1, South Kensington",0.3077,0.4815,0.0462,0.1077
+022159,"Ebury Bridge, Pimlico",0.3538,0.2222,0.0923,0.1077
+022160,"Chelsea Bridge, Pimlico",0.4154,0.4074,0.0769,0.0923
+022161,"Vincent Street, Pimlico",0.3538,0.2593,0.1385,0.0308
+022163,"Southwark Station 2, Southwark",0.2923,0.1852,0.0769,0.1231
+022164,"Eaton Square (South), Belgravia",0.1846,0.1481,0.0462,0.0462
+022165,"Fisherman's Walk West, Canary Wharf",0.2,0.2963,0.0308,0.0462
+022166,"Albert Gardens, Stepney",0.3538,0.2593,0.1538,0.0615
+022167,"Millharbour, Millwall",0.0769,0.0741,0.0154,0.0154
+022169,"Wren Street, Holborn",0.3692,0.2963,0.0462,0.1231
+022170,"Kennington Station, Kennington",0.3538,0.2963,0.0154,0.0923
+022171,"Red Lion Street, Holborn",0.4154,0.4074,0.0154,0.2308
+022172,"Bromley High Street, Bow",0.1846,0.1852,0.0154,0.0462
+022173,"Old Ford Road, Bethnal Green",0.1231,0.2593,0.0462,0.0
+022174,"Granby Street, Shoreditch",0.4154,0.4444,0.0923,0.0462
+022175,"Canton Street, Poplar",0.1846,0.037,0.0923,0.0154
+022176,"Reardon Street, Wapping",0.3231,0.1481,0.1077,0.1077
+022177,"Christian Street, Whitechapel",0.4308,0.2593,0.1077,0.0615
+022178,"Lindfield Street, Poplar",0.3077,0.4074,0.1077,0.0769
+022179,"Exhibition Road, Knightsbridge",0.9385,0.9259,0.0462,0.3231
+022180,"Cheapside, Bank",0.8769,0.3333,0.0154,0.4154
+022181,"Camley Street, Camden Town",0.1077,0.0741,0.0,0.0615
+022182,"South Parade, Chelsea",0.2769,0.1111,0.0308,0.1077
+022183,"Crinan Street, King's Cross",0.1231,0.1111,0.0154,0.0769
+200001,"Limerston Street, West Chelsea",0.9538,0.8148,0.2462,0.2615
+200002,"Jubilee Street, Stepney",0.3385,0.2593,0.0923,0.0
+200003,"Cheshire Street, Bethnal Green",0.3385,0.3333,0.0462,0.0308
+200004,"Lightermans Road, Millwall",0.3077,0.3704,0.1077,0.0308
+200005,"New Cavendish Street, Marylebone",0.2462,0.1481,0.0615,0.0923
+200006,"Hewison Street, Old Ford",0.3846,0.2963,0.1231,0.0462
+200007,"Holden Street, Battersea",0.1692,0.0,0.0769,0.0462
+200008,"Portman Square, Marylebone",0.2462,0.1111,0.0462,0.0615
+200009,"Stebondale Street, Cubitt Town",0.1231,0.1111,0.0308,0.0615
+200010,"Manresa Road, Chelsea",0.3846,0.1481,0.0462,0.1077
+200011,"Furze Green, Bow",0.6,0.3704,0.2,0.0462
+200012,"Stepney Green Station, Stepney",0.5538,0.5926,0.0615,0.1231
+200013,"Aston Street, Stepney",0.2308,0.5926,0.0462,0.0462
+200014,"Gunmakers Lane, Old Ford",0.2154,0.2963,0.0615,0.0308
+200015,"Ladbroke Grove Central, Ladbroke Grove",0.0154,0.0741,0.0,0.0
+200016,"Castlehaven Road, Camden Town",0.3077,0.5556,0.0923,0.0769
+200017,"Lancaster Gate , Bayswater",0.6154,0.4444,0.2,0.1077
+200018,"Spindrift Avenue, Millwall",0.1077,0.2222,0.0308,0.0308
+200019,"Malmesbury Road, Bow",0.0615,0.0741,0.0308,0.0
+200020,"Shadwell Station, Shadwell",0.3385,0.2593,0.0923,0.1231
+200021,"Hermitage Court, Wapping",0.1846,0.2963,0.0923,0.0615
+200022,"Saunders Ness Road, Cubitt Town",0.1692,0.2222,0.0,0.0462
+200023,"Heath Road, Battersea",0.1538,0.1481,0.0615,0.0154
+200024,"Queensbridge Road, Haggerston",0.1385,0.2222,0.0462,0.0308
+200025,"London Fields, Hackney Central",0.5846,0.7778,0.1231,0.1538
+200026,"Greenland Road, Camden Town",0.4154,0.4074,0.1231,0.0923
+200027,"Ford Road, Old Ford",0.2615,0.1852,0.0615,0.0769
+200028,"Elysium Place, Fulham",0.0769,0.1852,0.0308,0.0154
+200029,"Finlay Street, Fulham",0.2923,0.5556,0.1077,0.0308
+200030,"Driffield Road, Old Ford",0.3692,0.4074,0.0769,0.1077
+200031,"East Ferry Road, Cubitt Town",0.1231,0.0741,0.0462,0.0308
+200032,"Kennington Oval, Oval",0.3692,0.3333,0.1231,0.0615
+200033,"Philpot Street, Whitechapel",0.3385,0.037,0.0154,0.1077
+200034,"Wapping Lane, Wapping",0.6154,0.4074,0.2769,0.0769
+200035,"Walmer Road, Avondale",0.0615,0.0,0.0,0.0308
+200036,"Bell Lane, Liverpool Street",0.3846,0.2593,0.0923,0.0769
+200037,"Rectory Square, Stepney",0.1538,0.2222,0.0769,0.0308
+200038,"Ackroyd Drive, Bow",0.3385,0.6667,0.1538,0.0615
+200039,"Sail Street, Vauxhall",0.2923,0.3704,0.1077,0.0462
+200040,"Broomhouse Lane, Parsons Green",0.1385,0.1481,0.0769,0.0462
+200041,"Antill Road, Mile End",0.3231,0.1481,0.1231,0.0615
+200042,"York Hall, Bethnal Green",0.2769,0.2963,0.0462,0.1077
+200043,"Bishop's Avenue, Fulham",0.2615,0.5556,0.0154,0.0462
+200044,"New Fetter Lane, Holborn",0.3692,0.2222,0.0,0.2154
+200045,"Garnet Street, Shadwell",0.2154,0.1111,0.0923,0.0615
+200046,"Napier Avenue, Millwall",0.1231,0.1852,0.0308,0.0462
+200047,"Bethnal Green Garden, Bethnal Green",0.4462,0.3704,0.0769,0.0769
+200048,"Page Street, Westminster",0.5231,0.1481,0.1077,0.2
+200049,"St. Katharine's Way, Tower",0.3692,0.2593,0.1231,0.1231
+200050,"Naval Row, Blackwall",0.2462,0.2222,0.0769,0.0462
+200051,"Percival Street, Finsbury",0.1846,0.1481,0.0462,0.0154
+200052,"Exhibition Road Museums 2, South Kensington",0.2154,0.1852,0.0154,0.1077
+200053,"Killick Street, King's Cross",0.1692,0.0,0.0462,0.0615
+200054,"Jubilee Crescent, Cubitt Town",0.2,0.2593,0.0615,0.0462
+200056,"Vauxhall Walk, Vauxhall",0.2,0.1481,0.0154,0.0462
+200057,"Belford House, Haggerston",0.0923,0.1481,0.0154,0.0
+200058,"Northdown Street, King's Cross",0.1846,0.1852,0.0923,0.0308
+200059,"Crisp Road, Hammersmith",0.3231,0.3704,0.0462,0.0769
+200060,"Drayton Gardens, West Chelsea",0.4308,0.4444,0.1231,0.0769
+200061,"Westfield Southern Terrace ,Shepherd's Bush",0.0769,0.1111,0.0,0.0615
+200062,"William Morris Way, Sands End",0.3385,0.2963,0.0923,0.0769
+200063,"Mexfield Road, East Putney",0.0462,0.0741,0.0154,0.0
+200064,"Regent's Row , Haggerston",0.5385,0.7407,0.1231,0.1538
+200065,"Lansdowne Walk, Ladbroke Grove",0.1077,0.1481,0.0462,0.0308
+200066,"Import Dock, Canary Wharf",0.3538,0.4815,0.0154,0.1231
+200067,"Princedale Road , Holland Park",0.2923,0.2222,0.1231,0.0923
+200068,"Somerset House, Strand",0.3385,0.1481,0.0154,0.0769
+200069,"Knaresborough Place, Earl's Court",0.2923,0.2593,0.0615,0.0615
+200070,"Arlington Road, Camden Town",0.2462,0.2222,0.1385,0.0308
+200071,"Hoxton Street, Hoxton",0.2615,0.1111,0.1846,0.0308
+200072,"Houndsditch, Aldgate",0.4462,0.1481,0.0462,0.1846
+200073,"Cephas Street, Bethnal Green",0.4,0.3333,0.1231,0.0615
+200074,"Bury Place, Holborn",0.2462,0.1852,0.0154,0.1385
+200076,"Westminster Bridge Road, Elephant & Castle",0.0154,0.0741,0.0154,0.0
+200077,"Vicarage Crescent, Battersea",0.5077,0.2593,0.2,0.0923
+200078,"Aberfeldy Street, Poplar",0.1385,0.1852,0.0462,0.0154
+200079,"Ram Street, Wandsworth",0.3692,0.3704,0.1077,0.0769
+200080,"Russell Gardens, Olympia",0.0923,0.1111,0.0308,0.0154
+200081,"Coomer Place, West Kensington",0.4308,0.4074,0.0769,0.1077
+200082,"St. Mary & St. Michael Church, Stepney",0.0923,0.037,0.0308,0.0154
+200083,"Pritchard's Road, Bethnal Green",0.4923,0.5185,0.1692,0.0615
+200084,"Doddington Grove, Kennington",0.5077,0.1111,0.1692,0.1077
+200086,"Ilchester Gardens, Bayswater",0.4154,0.2222,0.1231,0.0154
+200088,"Clarges Street, Mayfair",0.1692,0.037,0.0308,0.0462
+200089,"Chrisp Street Market, Poplar",0.3385,0.4074,0.0462,0.0615
+200090,"Pennington Street, Wapping",0.2923,0.2593,0.1077,0.0615
+200091,"Wandsworth Town Station, Wandsworth",0.2308,0.1481,0.0769,0.0769
+200092,"Mudchute DLR, Cubitt Town",0.0923,0.0,0.0154,0.0308
+200093,"Thurtle Road, Haggerston",0.1846,0.1481,0.1231,0.0154
+200094,"St. Bride Street, Holborn",0.5077,0.1111,0.0462,0.2462
+200096,"Green Park Station, Mayfair",0.5231,0.7407,0.0615,0.1846
+200097,"Beryl Road, Hammersmith",0.3077,0.2963,0.0462,0.0615
+200098,"Aintree Street, Fulham",0.4308,0.3704,0.1846,0.1077
+200099,"Upper Bank Street, Canary Wharf",0.5231,0.1852,0.0615,0.2154
+200101,"Monument Street, Monument",0.6462,0.4444,0.0615,0.3692
+200102,"Harford Street, Mile End",0.3231,0.2593,0.0769,0.0462
+200105,"Bonny Street, Camden Town",0.5385,0.5185,0.2,0.0615
+200106,"Spanish Road, Clapham Junction",0.0769,0.1481,0.0154,0.0308
+200108,"Bishop's Bridge Road East, Bayswater",0.1846,0.1852,0.0154,0.0923
+200109,"Alpha Grove, Millwall",0.2154,0.2593,0.0769,0.0308
+200110,"Bishop's Bridge Road West, Bayswater",0.4,0.5185,0.0769,0.0769
+200111,"Abbotsbury Road, Holland Park",0.1692,0.1111,0.0769,0.0308
+200112,"Cadogan Close, Victoria Park",0.2,0.2222,0.0615,0.0
+200113,"Smugglers Way, Wandsworth",0.1385,0.2593,0.0615,0.0462
+200114,"Orbel Street, Battersea",0.2308,0.2593,0.0769,0.0615
+200115,"Flamborough Street, Limehouse",0.5692,0.5185,0.2154,0.0923
+200116,"Vereker Road, West Kensington",0.4,0.3333,0.1846,0.0923
+200118,"Albert Street, Camden Town",0.2308,0.1481,0.0615,0.0615
+200119,"Dorothy Road, Clapham Junction",0.2308,0.1481,0.1231,0.0308
+200120,"Grant Road East, Clapham Junction",0.3846,0.2222,0.1231,0.0923
+200121,"Shoreditch Court, Haggerston",0.2462,0.2222,0.0923,0.0462
+200122,"Hawley Crescent, Camden Town",0.2,0.1111,0.0615,0.0615
+200123,"Burdett Road, Mile End",0.5692,0.2963,0.1385,0.0923
+200124,"Clarendon Road, Avondale",0.1692,0.0741,0.1077,0.0
+200125,"Putney Bridge Station, Fulham",0.0769,0.3704,0.0,0.0308
+200126,"Usk Road, Clapham Junction",0.1846,0.1852,0.0462,0.0154
+200127,"East India DLR, Blackwall",0.2615,0.4074,0.0615,0.0308
+200128,"Queen Street 2, Bank",0.8308,0.1852,0.1846,0.3538
+200129,"Charlotte Terrace, Angel",0.2308,0.037,0.0462,0.0308
+200131,"Clarkson Street, Bethnal Green",0.0923,0.1481,0.0154,0.0462
+200132,"Gaywood  Street, Elephant & Castle",0.3077,0.3704,0.0769,0.0769
+200133,"South Lambeth Road, Vauxhall",0.5846,0.5185,0.2154,0.1077
+200134,"Albany Street, The Regent's Park",0.4154,0.3333,0.1077,0.0769
+200135,"Selby Street, Whitechapel",0.2308,0.2593,0.1077,0.0
+200136,"BBC White City, White City",0.4462,0.037,0.0615,0.2308
+200137,"Caldwell Street, Stockwell",0.3231,0.1852,0.1231,0.0615
+200138,"Heron Quays DLR, Canary Wharf",0.0308,0.0,0.0,0.0154
+200141,"Westfield Ariel Way, White City",0.2923,0.1852,0.0462,0.1077
+200142,"Hammersmith Road, Hammersmith",0.3846,0.1111,0.1692,0.0308
+200143,"Lancaster Drive, Blackwall",0.0615,0.0741,0.0308,0.0
+200144,"Sea Containers, South Bank",0.3692,0.037,0.0462,0.1538
+200145,"Gloucester Avenue, Camden Town",0.2,0.1852,0.0462,0.0154
+200146,"Newby Place, Poplar",0.1231,0.037,0.0154,0.0462
+200147,"Salmon Lane, Limehouse",0.2615,0.5926,0.1077,0.0923
+200148,"Ansell House, Stepney",0.5538,0.2963,0.1385,0.1231
+200149,"Watney Street, Shadwell",0.3846,0.3333,0.1077,0.0615
+200150,"Cantrell Road, Bow",0.1077,0.0741,0.0462,0.0308
+200151,"Hoxton Station, Hoxton",0.3538,0.3704,0.1231,0.0462
+200152,"Pitfield Street North,Hoxton",0.4923,0.7037,0.2308,0.0923
+200153,"Blythe Road, Olympia",0.2462,0.3333,0.0615,0.0462
+200154,"Hansard Mews, Holland Park",0.1846,0.0741,0.0462,0.0615
+200155,"Gascoyne Road, Victoria Park",0.2615,0.3704,0.0923,0.0308
+200156,"Pott Street, Bethnal Green",0.3692,0.2963,0.1385,0.0769
+200157,"Fournier Street, Whitechapel",0.2923,0.5185,0.0,0.0462
+200158,"Whiston Road, Haggerston",0.2923,0.1481,0.0923,0.0462
+200159,"Goldsmith's Row, Haggerston",0.3385,0.3333,0.1692,0.0462
+200160,"Langdon Park, Poplar",0.1846,0.2222,0.0615,0.0154
+200161,"Clinton Road, Mile End",0.2462,0.1852,0.0615,0.0154
+200162,"Watney Market, Stepney",0.3846,0.2963,0.1077,0.0462
+200163,"Jubilee Plaza, Canary Wharf",0.4308,0.4815,0.0154,0.1846
+200165,"Wellington Row, Bethnal Green",0.3077,0.2963,0.2,0.0154
+200166,"Southerton Road, Hammersmith",0.3538,0.4074,0.0615,0.1385
+200167,"Twig Folly Bridge, Mile End",0.3231,0.3333,0.0923,0.0308
+200168,"Southern Grove, Bow",0.1846,0.1481,0.0,0.0462
+200169,"Ashley Crescent, Battersea",0.2769,0.1852,0.1385,0.0615
+200170,"Esmond Street, Putney",0.1077,0.1481,0.0462,0.0154
+200171,"Peterborough Road, Sands End",0.1385,0.037,0.0308,0.0462
+200172,"Lansdowne Road, Ladbroke Grove",0.2769,0.1111,0.0615,0.1231
+200173,"Courland Grove, Wandsworth Road",0.4769,0.7037,0.2462,0.0769
+200174,"Mostyn Grove, Bow",0.3538,0.2222,0.1077,0.0308
+200175,"Wandsworth Rd, Isley Court, Wandsworth Road",0.1231,0.037,0.0308,0.0154
+200176,"Sheepcote Lane, Battersea",0.2923,0.1481,0.0923,0.0615
+200177,"Santos Road, Wandsworth",0.1077,0.037,0.0615,0.0154
+200178,"Buckingham Gate, Westminster",0.2154,0.2222,0.0462,0.1077
+200179,"Silverthorne Road, Battersea",0.1538,0.2222,0.0308,0.0154
+200180,"South Park, Sands End",0.3692,0.1481,0.1385,0.1077
+200181,"Richmond Way, Shepherd's Bush",0.2308,0.1481,0.1077,0.0462
+200182,"Rainville Road, Hammersmith",0.1692,0.0741,0.0462,0.0462
+200183,"Battersea Park Road, Nine Elms",1.2769,1.2963,0.2769,0.1692
+200184,"Erin Close, Walham Green",0.2923,0.2222,0.0923,0.0923
+200185,"St. John's Road, Clapham Junction",0.4923,0.5185,0.1077,0.1231
+200186,"Nantes Close, Wandsworth",0.0615,0.037,0.0154,0.0
+200187,"Morie Street, Wandsworth",0.0615,0.1111,0.0462,0.0154
+200188,"Neville Gill Close, Wandsworth",0.2154,0.037,0.1385,0.0154
+200189,"Phene Street, Chelsea",0.3231,0.1852,0.1538,0.0769
+200190,"Queen's Circus, Battersea Park",0.5538,0.6667,0.1385,0.1692
+200191,"Spencer Park, Wandsworth Common",0.0769,0.0,0.0462,0.0154
+200192,"Fawcett Close, Battersea",0.2,0.037,0.0615,0.0154
+200193,"Snowsfields, London Bridge",0.5538,0.5185,0.0923,0.1538
+200194,"Clarence Walk, Stockwell",0.2154,0.037,0.0462,0.0154
+200195,"St Martins Close, Camden Town",0.1231,0.2222,0.0615,0.0308
+200196,"Simpson Street, Clapham Junction",0.3846,0.1481,0.1846,0.0615
+200197,"Barons Court Station, West Kensington",0.1538,0.4074,0.0,0.0308
+200198,"Seymour Place, Marylebone",0.3846,0.1852,0.1231,0.0308
+200199,"Stanley Grove, Battersea",0.1385,0.1111,0.0769,0.0154
+200200,"Great Suffolk Street, The Borough",0.2923,0.1481,0.1385,0.0462
+200201,"Battersea Church Road, Battersea",0.2923,0.3704,0.1077,0.0923
+200202,"Storey's Gate, Westminster",0.6154,0.5556,0.0462,0.2154
+200203,"King Edward Street, St Pauls",0.1692,0.0,0.0154,0.0462
+200204,"Northfields, Wandsworth",0.0769,0.0,0.0,0.0615
+200205,"Montserrat Road , Putney",0.1231,0.0741,0.0615,0.0154
+200206,"Chicheley Street, South Bank",0.5692,0.5556,0.1385,0.1231
+200207,"Hartington Road, Stockwell",0.2615,0.1111,0.1538,0.0462
+200208,"Sugden Road, Clapham",0.1077,0.0741,0.0308,0.0154
+200209,"Shepherd's Bush Road North, Shepherd's Bush",0.3231,0.2963,0.1231,0.0462
+200210,"Westbridge Road, Battersea",0.5846,0.4444,0.1385,0.2154
+200211,"Union Grove, Wandsworth Road",0.2,0.1111,0.1077,0.0154
+200212,"Blackfriars Station, St. Paul's",0.6,0.0741,0.0923,0.2923
+200213,"Durant Street, Bethnal Green",0.4,0.4074,0.2,0.0769
+200214,"Woodstock Grove, Shepherd's Bush",0.4923,0.6667,0.0769,0.1077
+200215,"Greyhound Road, Hammersmith",0.3538,0.2963,0.1077,0.0769
+200216,"Clements Road, Bermondsey",0.1231,0.0,0.0462,0.0
+200217,"Disraeli Road, Putney",0.1846,0.2222,0.0308,0.0462
+200218,"Addison Road, Holland Park",0.1231,0.1111,0.0615,0.0462
+200219,"Osiers Road, Wandsworth",0.1538,0.1852,0.0615,0.0154
+200220,"Blythe Road West, Shepherd's Bush",0.1692,0.0741,0.0308,0.0462
+200221,"Crabtree Lane, Fulham",0.2,0.1111,0.0308,0.0615
+200222,"Danvers Street, West Chelsea",0.1692,0.1852,0.0154,0.0923
+200223,"Ashmole Estate, Oval",0.2462,0.2222,0.1385,0.0308
+200224,"Colet Gardens, Hammersmith",0.1077,0.1111,0.0154,0.0
+200226,"Kingsway Southbound, Strand",0.3385,0.1111,0.0,0.0923
+200227,"Westfield Library Corner, Shepherd's Bush",0.3538,0.2593,0.1077,0.0923
+200229,"Fulham Park Road, Fulham",0.2154,0.1481,0.1231,0.0
+200230,"Maplin Street, Mile End",0.6,0.5185,0.1231,0.1077
+200231,"Abingdon Green, Westminster",0.5385,0.2222,0.0615,0.0923
+200232,"Preston's Road, Cubitt Town",0.1385,0.0741,0.0615,0.0154
+200233,"South Quay East, Canary Wharf",0.0769,0.037,0.0,0.0308
+200234,"Bancroft Road, Bethnal Green",0.3077,0.1481,0.1385,0.0615
+200235,"Manbre Road, Hammersmith",0.1231,0.0741,0.0154,0.0769
+200236,"Greenberry Street, St.John's Wood",0.0923,0.2593,0.0462,0.0308
+200237,"Parson's Green , Parson's Green",0.5231,0.3333,0.1231,0.1077
+200238,"Westferry DLR, Limehouse",0.2923,0.3704,0.1077,0.0462
+200239,"Old Montague Street, Whitechapel",0.2462,0.3704,0.0615,0.0154
+200240,"Ferndale Road, Brixton",0.4308,0.3704,0.1077,0.0769
+200241,"Bonner Gate, Victoria Park",0.5846,0.7778,0.0769,0.1385
+200242,"Merchant Street, Bow",0.1077,0.1481,0.0154,0.0154
+200243,"St. John's Park, Cubitt Town",0.0923,0.0741,0.0615,0.0308
+200244,"Hollybush Gardens, Bethnal Green",0.1077,0.1852,0.0769,0.0
+200246,"Eagle Wharf Road, Hoxton",0.6769,0.6667,0.3077,0.1077
+200247,"Globe Town Market, Bethnal Green",0.3231,0.2963,0.0923,0.0923
+200248,"Pitfield Street Central, Hoxton",0.3231,0.2593,0.0923,0.0923
+200249,"Queen Mary's, Mile End",0.5385,0.5185,0.0615,0.1538
+200250,"Cleveland Way, Stepney",0.7231,0.6296,0.1231,0.1846
+200251,"Bow Road Station, Bow",0.3385,0.2222,0.0769,0.0923
+200252,"Bow Church Station, Bow",0.3077,0.5556,0.0923,0.0615
+200253,"Fore Street Avenue, Guildhall",0.2615,0.037,0.0154,0.1231
+200254,"Teviot Street, Poplar",0.1077,0.037,0.0308,0.0
+200255,"Devons Road, Bow",0.3077,0.4074,0.1077,0.0769
+200256,"Sutton Street, Shadwell",0.4,0.5185,0.1538,0.0769
+300001,"Sandilands Road, Walham Green",0.2923,0.4444,0.1231,0.0154
+300002,"Brook Green South, Brook Green",0.0462,0.1481,0.0154,0.0
+300003,"Eel Brook Common, Walham Green",0.1692,0.0741,0.0462,0.0615
+300004,"Harris Academy, Bermondsey",0.2615,0.1852,0.0923,0.0615
+300005,"Ethelburga Estate, Battersea Park",0.5692,0.2963,0.1538,0.1385
+300006,"Clapham South, Clapham South",0.3231,0.1111,0.1231,0.0769
+300007,"Rifle Place, Avondale",0.1692,0.2222,0.0462,0.0462
+300008,"Normand Park, West Kensington",0.5231,0.5185,0.2769,0.0769
+300009,"World's End Place, West Chelsea",0.4154,0.4074,0.1231,0.0923
+300010,"Surrey Lane, Battersea",0.2462,0.1852,0.1385,0.0615
+300011,"Victoria Park Road, Hackney Central",0.2615,0.1852,0.0769,0.1077
+300012,"Irene Road, Parsons Green",0.1231,0.0,0.0615,0.0154
+300013,"Austin Road, Battersea Park",0.2154,0.1852,0.0154,0.0615
+300014,"Falcon Road, Clapham Junction",0.6308,0.4444,0.2,0.1385
+300015,"Binfield Road, Stockwell",0.3077,0.5185,0.0769,0.0923
+300018,"Charing Cross Hospital, Hammersmith",0.5385,0.1481,0.1692,0.1846
+300019,"Felsham Road, Putney",0.1538,0.2222,0.0462,0.0154
+300020,"West Kensington Station, West Kensington",0.2462,0.2593,0.1231,0.0154
+300021,"Podium, Queen Elizabeth Olympic Park",0.4308,0.6296,0.0,0.1538
+300022,"Evesham Street, Avondale",0.0923,0.1481,0.0308,0.0308
+300023,"All Saints Church, Portobello",0.4308,0.4815,0.2462,0.0769
+300024,"Dunston Road , Haggerston",0.2923,0.1852,0.1077,0.0462
+300025,"Archbishop's Park, Waterloo",0.3231,0.0741,0.0615,0.1538
+300026,"All Saints' Road, Portobello",0.1385,0.2222,0.0615,0.0
+300027,"Mile End Park Leisure Centre, Mile End",0.3385,0.4074,0.1077,0.0308
+300028,"Everington Street, Fulham",0.2462,0.1852,0.0923,0.0615
+300029,"Lee Valley VeloPark, Queen Elizabeth Olympic Park",0.2769,0.3704,0.0308,0.0462
+300030,"Thorndike Close, West Chelsea",0.1538,0.2593,0.0154,0.0308
+300031,"Islington Green, Angel",0.7692,0.6296,0.1385,0.1538
+300032,"Victoria & Albert Museum, South Kensington",0.2308,0.2963,0.0,0.0462
+300033,"Putney Rail Station, Putney",0.0923,0.0741,0.0,0.0462
+300034,"St. Mark's Road, North Kensington",0.2154,0.2963,0.1077,0.0769
+300035,"Carnegie Street, King's Cross",0.2,0.2593,0.0769,0.0462
+300036,"Teversham Lane, Stockwell",0.2462,0.1481,0.1231,0.0615
+300037,"Ravenscourt Park Station, Hammersmith",0.4923,0.3704,0.1231,0.1385
+300038,"Star Road, West Kensington",0.2308,0.2593,0.0769,0.0308
+300039,"Wendon Street, Old Ford",0.2615,0.2963,0.1077,0.0154
+300040,"Ada Street, Hackney Central",0.2923,0.2963,0.1692,0.0308
+300041,"Finnis Street, Bethnal Green",0.2,0.1481,0.0923,0.0154
+300042,"Upper Richmond Road, Putney",0.1077,0.1481,0.0462,0.0
+300043,"St. Peter's Terrace, Fulham",0.3692,0.2593,0.2,0.0462
+300044,"Putney Bridge Road, East Putney",0.0462,0.0741,0.0308,0.0154
+300045,"Albert Bridge Road, Battersea Park",0.3846,0.3704,0.1538,0.0615
+300046,"Alma Road, Wandsworth",0.0615,0.1481,0.0,0.0154
+300047,"Alfreda Street, Battersea Park",0.2615,0.1111,0.0769,0.0154
+300048,"Stainsby Road , Poplar",0.2923,0.1481,0.1538,0.0462
+300049,"Aylward Street, Stepney",0.2462,0.2593,0.0615,0.0462
+300050,"Walworth Square, Walworth",0.5385,0.6296,0.1846,0.1077
+300051,"Hibbert Street, Battersea",0.2923,0.1481,0.1538,0.0462
+300052,"Parsons Green Station, Parsons Green",0.3538,0.4444,0.0923,0.0769
+300053,"Stephendale Road, Sands End",0.3077,0.2593,0.1538,0.0308
+300054,"Chesilton Road, Fulham",0.2923,0.0741,0.1692,0.0462
+300055,"Stewart's Road, Wandsworth Road",0.1385,0.1111,0.0615,0.0154
+300056,"Mile End Stadium, Mile End",0.2923,0.2593,0.0615,0.0769
+300057,"Westbourne Park Road, Portobello",0.1231,0.1852,0.0615,0.0154
+300058,"The Vale, Chelsea",0.4308,0.5556,0.1231,0.0923
+300059,"The Blue, Bermondsey",0.2462,0.1852,0.1077,0.0462
+300060,"Brandon Street, Walworth",0.2615,0.2593,0.1385,0.0462
+300061,"Crimscott Street, Bermondsey",0.4154,0.3704,0.1077,0.1077
+300062,"South Bermondsey Station, Bermondsey",0.3231,0.1852,0.0923,0.0769
+300063,"Burgess Park Albany Road, Walworth",0.4923,0.7407,0.2,0.0615
+300064,"Ranelagh Gardens, Fulham",0.1538,0.0741,0.0769,0.0154
+300065,"Clapham Common North Side, Clapham Common",0.2308,0.1852,0.1231,0.0308
+300067,"Grenfell Road, Avondale",0.2308,0.1111,0.0615,0.0615
+300068,"Humbolt Road, Fulham",0.3231,0.1852,0.1385,0.0154
+300069,"Harcourt Terrace, West Brompton",0.3077,0.3704,0.1385,0.0615
+300070,"Imperial Wharf Station, Sands End",0.4923,0.2963,0.1231,0.1077
+300071,"Elgin Avenue, Maida Hill",0.2308,0.1852,0.0769,0.0154
+300072,"Broadley Terrace, Marylebone",0.2923,0.1111,0.1077,0.0615
+300073,"Prince of Wales Drive, Battersea Park",0.2769,0.1852,0.0923,0.0308
+300074,"Newton Street, Covent Garden",0.3692,0.037,0.0154,0.0769
+300075,"Upcerne Road, West Chelsea",0.2154,0.1481,0.0308,0.0615
+300076,"Lots Road, West Chelsea",0.2,0.1481,0.0769,0.0154
+300077,"Ingrave Street, Clapham Junction",0.1231,0.0741,0.0462,0.0154
+300078,"Oxford Road, Putney",0.0769,0.037,0.0308,0.0154
+300079,"London Street, Paddington",0.8769,0.5926,0.3077,0.2308
+300080,"Culvert Road, Battersea",0.1846,0.1111,0.0923,0.0308
+300081,"Haggerston Road, Haggerston",0.3385,0.2222,0.1077,0.0769
+300082,"Bridge Avenue, Hammersmith",0.5385,0.2222,0.0,0.1692
+300083,"Duke Street Hill, London Bridge",1.3846,0.9259,0.3077,0.4308
+300084,"Sirdar Road, Avondale",0.0615,0.0,0.0308,0.0
+300085,"Freston Road, Avondale",0.1231,0.1481,0.0154,0.0462
+300086,"Fulham Broadway, Walham Green",0.7538,0.6667,0.2,0.2308
+300087,"Imperial Road, Sands End",0.2,0.2593,0.0769,0.0154
+300088,"Queensdale Road, Shepherd's Bush",0.2,0.1111,0.0154,0.0
+300089,"Ormonde Gate, Chelsea",0.3846,0.3333,0.0923,0.0923
+300090,"Blenheim Crescent, Ladbroke Grove",0.2,0.4074,0.0308,0.0308
+300091,"Hortensia Road, West Brompton",0.2615,0.2222,0.0615,0.0769
+300092,"Hertford Road, De Beauvoir Town",0.2615,0.2963,0.0923,0.0462
+300093,"Park Lane, Mayfair",0.2308,0.3333,0.0154,0.0615
+300094,"Plough Terrace, Clapham Junction",0.1846,0.1481,0.0462,0.0462
+300095,"Michael Road, Walham Green",0.2769,0.1481,0.1077,0.0462
+300096,"Tallis Street, Temple",0.3077,0.1481,0.0154,0.1846
+300097,"Gwendwr Road, West Kensington",0.2308,0.1481,0.0615,0.0462
+300098,"Hurlingham Park, Parsons Green",0.1077,0.1111,0.0308,0.0
+300099,"Adeline Place, Bloomsbury",0.2923,0.1481,0.0154,0.1231
+300100,"Limburg Road, Clapham Junction",0.1231,0.0741,0.1077,0.0154
+300101,"Little Brook Green, Brook Green",0.2769,0.4815,0.0615,0.0615
+300200,"East Village, Queen Elizabeth Olympic Park",0.2462,0.5926,0.0308,0.0462
+300201,"Coram Street, Bloomsbury",0.2615,0.1852,0.0308,0.0923
+300202,"Kings Gate House, Westminster",0.2615,0.0,0.0154,0.1692
+300203,"Euston Square Gardens, Euston",0.2769,0.2222,0.0923,0.0462
+300204,"Victoria Rise, Clapham Common",0.1846,0.1852,0.1077,0.0154
+300205,"Cromer Street, Bloomsbury",0.1846,0.2222,0.0462,0.0462
+300206,"Saltoun Road, Brixton",0.2462,0.2222,0.1385,0.0462
+300207,"Gauden Road, Clapham",0.3538,0.3333,0.1538,0.0615
+300208,"Lavington Street, Bankside",0.2462,0.2593,0.0,0.1231
+300209,"Albert Square, Stockwell",0.3077,0.2222,0.1385,0.0308
+300210,"Halford Road, West Kensington",0.3692,0.1481,0.2154,0.0308
+300211,"Ossulston Street, Somers Town",0.3385,0.1111,0.1077,0.1385
+300212,"Birkenhead Street, King's Cross",0.5846,0.2963,0.2769,0.0615
+300213,"Monier Road, Hackney Wick",0.2615,0.5556,0.0462,0.0923
+300214,"Blackfriars Road, Southwark",0.6,0.4074,0.0462,0.2923
+300215,"St John's Crescent, Brixton",0.1692,0.1852,0.0769,0.0154
+300216,"Gas Holders, Battersea Park",0.6615,0.7037,0.1538,0.1077
+300217,"Here East North, Queen Elizabeth Olympic Park",0.0769,0.1111,0.0154,0.0308
+300219,"Here East South, Queen Elizabeth Olympic Park",0.1231,0.1481,0.0,0.0462
+300220,"Farringdon Street, Holborn",0.2615,0.037,0.0308,0.1846
+300221,"Battersea Power Station, Battersea Park",0.8308,1.4444,0.0769,0.1846
+300222,"Fore Street, Guildhall",0.3077,0.037,0.0154,0.2154
+300224,"New Spring Gardens Walk, Vauxhall",0.1385,0.0741,0.0462,0.0154
+300225,"Normandy Road, Stockwell",0.3231,0.2593,0.1385,0.0615
+300226,"Copper Box Arena, Queen Elizabeth Olympic Park",0.3538,0.3333,0.0308,0.0308
+300227,"Timber Lodge, Queen Elizabeth Olympic Park",0.2923,0.4444,0.0615,0.0615
+300228,"Westferry Circus, Canary Wharf",0.3231,0.2593,0.0769,0.0923
+300229,"Sidney Road, Stockwell",0.3231,0.3333,0.1231,0.0462
+300230,"Wynne Road, Stockwell",0.0769,0.1481,0.0462,0.0154
+300231,"Lambeth Palace Road, Waterloo",0.6154,0.4815,0.0769,0.2154
+300233,"Aquatic Centre, Queen Elizabeth Olympic Park",0.5692,0.5185,0.0154,0.2462
+300234,"Stratford Station, Stratford",0.4154,0.7037,0.0769,0.1692
+300235,"York Way, Kings Cross",0.3846,0.3704,0.1077,0.0923
+300236,"Bevington Road West, North Kensington",0.3846,0.4444,0.1077,0.0615
+300237,"Tate Modern, Bankside",0.4308,0.2963,0.0462,0.2308
+300238,"Southwark Street, Bankside",0.2,0.1481,0.0,0.0923
+300239,"Victory Place, Walworth",0.1385,0.1852,0.0769,0.0
+300240,"Lincoln's Inn Fields, Holborn",0.3846,0.1481,0.0,0.2
+300241,"Handyside Street, King's Cross",0.4923,0.2593,0.1231,0.0615
+300242,"Allington Street, Victoria",1.1077,0.5926,0.2308,0.3231
+300243,"Good's Way, King's Cross",0.5077,0.2963,0.0769,0.1231
+300244,"The Metropolitan, Portobello",0.2,0.2222,0.0462,0.0462
+300245,"Clapham Road, Lingham Street, Stockwell",0.1846,0.037,0.0923,0.0154
+300246,"Belvedere Road 2, South Bank",0.3077,0.2222,0.0923,0.0615
+300247,"Cranmer Road, Stockwell",0.4923,0.3704,0.2154,0.1846
+300249,"Westminster Pier, Westminster",0.7231,0.8889,0.1231,0.3077
+300250,"Temple Gardens, Temple",0.4154,0.2593,0.0308,0.1692
+300252,"Canada Water Station, Rotherhithe",0.5538,0.7407,0.1538,0.0923
+300253,"Bermondsey Station, Bermondsey",0.5231,0.3333,0.1692,0.1231
