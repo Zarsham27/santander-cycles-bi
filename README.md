@@ -77,6 +77,7 @@ Full WEKA outputs are in [`weka/`](weka/).
 ```
 data/      cleaned 24,788-journey sample and the station feature files
 scripts/   sample_and_clean.py – rebuilds the sample and features from the TfL files
+tableau/   packaged Tableau workbook (.twbx) with both dashboards
 weka/      WEKA outputs for the three clustering iterations
 images/    dashboards, key charts and the cluster plot
 ```
